@@ -1,8 +1,11 @@
 {
-  "name": "vqm-porfolio-publish",
+  "name": "vqm-porfolio-v5",
   "private": true,
+  "description": "VQM Portfolio V5",
+  "author": "Vuong Quyen Mai",
+  "license": "MIT",
+  "homepage": "revoloero.github.io/vqm-porfolio-v5/",
   "version": "0.0.0",
-  "homepage": "https://revoloero.github.io/",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,19 +17,19 @@
   },
   "dependencies": {
     "gh-pages": "^6.3.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.4.0"
   },
   "devDependencies": {
-    "@eslint/js": "^9.19.0",
-    "@types/react": "^19.0.8",
-    "@types/react-dom": "^19.0.3",
-    "@vitejs/plugin-react": "^4.3.4",
-    "eslint": "^9.19.0",
-    "eslint-plugin-react": "^7.37.4",
-    "eslint-plugin-react-hooks": "^5.0.0",
-    "eslint-plugin-react-refresh": "^0.4.18",
-    "globals": "^15.14.0",
-    "vite": "^6.1.0"
+    "@eslint/js": "^9.29.0",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.2",
+    "eslint": "^9.29.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.2.0",
+    "vite": "^7.0.0"
   }
 }
